@@ -1,0 +1,20 @@
+.head-span{
+    font-family: 'ZCOOL KuaiLe', cursive;
+}
+.btn{
+    cursor: pointer;
+    filter: brightness(70%);
+}
+.btn:hover{
+    filter: brightness(100%);
+}
+#Restart{
+    background: linear-gradient(135deg, #07B9CE 0%, #3969E7 50%, #7D2AE7 100%);
+    cursor: pointer;
+    animation: glow-blink 1.5s infinite alternate
+}
+
+#Restart:hover{
+    box-shadow: 0 0 4px #ffffff, 0 0 4px #ffffff, 0 0 6px #ffffff, 0 0 8px #ffffff;
+    border-color: #ffffff; /* Darker/faded color when "off" */
+}

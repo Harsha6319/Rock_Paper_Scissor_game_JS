@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="icon" type="image/x-icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPEtdbVWkU75MvdSmRUj3d1kZ5vsHaatJP1w&s">
+    <title>Rock-Paper-Scissors</title>
+</head>
+<body class="bg-black">
+    
+    <main class=" p-5">
+        <h1 class="heading text-4xl text-center "><span class="head-span text-[#E56262]">Rock </span><span class="head-span text-[#789FF7]">Paper </span><span class="head-span text-[#5CCE77]">Scissors</span></h1>
+        <div class="flex justify-center items-center md:gap-30 gap-10 mt-10">
+            <div id="userImgContainer" class="flex flex-col justify-center items-center gap-5"><p class="text-[#FFDEAD]">YOU: <span id="userScore">0</span></p><img src="https://sihoonathan.github.io/rock-paper-scissors/assets/img/scissors2.png" id="userImg" class="md:h-50 md:w-50 h-35 w-35"></div>
+            <div class="between bg-white h-80 w-1"></div>
+            <div id="computerImgContainer" class="flex flex-col justify-center items-center gap-5"><p class="text-[#FFDEAD]">COMPUTER: <span id="computerScore">0</span></p><img src="https://sihoonathan.github.io/rock-paper-scissors/assets/img/scissors2.png" id="computerImg" class="md:h-50 md:w-50  h-35 w-35"></div>
+        </div>
+
+        <h1 class="text-[#FFDEAD] text-xl text-center mt-4">Rounds: <span id="Rounds">0</span></h1>
+        <h1 id="winCard" class="text-[#FFDEAD] text-2xl text-center mt-4"></h1>
+
+        <div class="flex items-center justify-center md:gap-10 gap-5 mt-10">
+            <button id="rockBtn" class="btn"><img src="https://sihoonathan.github.io/rock-paper-scissors/assets/img/rock2.png" class="md:h-30 md:w-30 h-15 w-15"></button>
+            <button id="paperBtn" class="btn"><img src="https://sihoonathan.github.io/rock-paper-scissors/assets/img/paper2.png" class="md:h-30 md:w-30 h-15 w-15"></button>
+            <button id="scissorBtn" class="btn"><img src="https://sihoonathan.github.io/rock-paper-scissors/assets/img/scissors2.png" class="md:h-30 md:w-30 h-15 w-15"></button>
+        </div>
+        <div class="flex items-center justify-center gap-10 mt-10 mb-10">
+            <button id="Restart" onclick="window.location.href='#'" class="text-white rounded-md p-3">Restart Game!</button>
+        </div>
+    </main>
+    <footer>
+        <h1 class="text-2xl text-center bg-[#FFDEAD]">By Harsha</h1>
+    </footer>
+
+<script src="index.js"></script>
+</body>
+</html>
+
+<!-- https://sihoonathan.github.io/rock-paper-scissors/assets/img/scissors2.png scissors-->
+<!-- https://sihoonathan.github.io/rock-paper-scissors/assets/img/rock2.png rock-->
+<!-- https://sihoonathan.github.io/rock-paper-scissors/assets/img/paper2.png paper-->
